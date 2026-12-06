@@ -89,7 +89,10 @@ static Rcpp::List readRecs(std::iostream &fs) {
   while (!fs.eof()) {
     std::string rechead;
     std::getline(fs, rechead);
-    if (rechead == "") {
+    if (rechead.empty() == false && (rechead.back() == '\n' || rechead.back() == '\r')) {
+      rechead.pop_back();
+    }
+    if (rechead.empty() == true) {
       // End of file
       break;
     }
