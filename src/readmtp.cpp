@@ -138,7 +138,7 @@ static Rcpp::List readRecs(std::iostream &fs) {
           if (label.empty() == false) {
             values.attr("name") = label;
           }
-          columns[std::format("K{}", objid)] = values;
+          constants[std::format("K{}", objid)] = values;
         }
       }
     }
@@ -230,7 +230,7 @@ static Rcpp::List readRecs(std::iostream &fs) {
         if (label.empty() == false) {
           values.attr("name") = label;
         }
-        columns[std::format("K{}", objid)] = values;
+        constants[std::format("K{}", objid)] = values;
       }
     }
     else if (objtype == 100) { // Author
