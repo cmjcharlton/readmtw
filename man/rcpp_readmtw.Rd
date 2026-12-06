@@ -10,7 +10,7 @@ rcpp_readmtw(filename)
 \item{filename}{name of file to open}
 }
 \value{
-A list containing a lists of constants, matrices and columns that are
+A list containing lists of constants, matrices and columns that are
 stored in the worksheet.
 }
 \description{

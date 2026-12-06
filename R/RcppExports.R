@@ -6,7 +6,7 @@
 #' This function allows reading data the minitab portable file format (MTP)
 #' 
 #' @param filename name of file to open
-#' @return A list containing a lists of constants, matrices and columns that are
+#' @return A list containing lists of constants, matrices and columns that are
 #' stored in the worksheet.
 #' @export
 rcpp_readmtp <- function(filename) {
@@ -18,7 +18,7 @@ rcpp_readmtp <- function(filename) {
 #' This function allows reading data from a variety of historic Minitab formats
 #' 
 #' @param filename name of file to open
-#' @return A list containing a lists of constants, matrices and columns that are
+#' @return A list containing lists of constants, matrices and columns that are
 #' stored in the worksheet.
 #' @export
 rcpp_readmtw <- function(filename) {
